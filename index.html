@@ -13,11 +13,50 @@
         body {
             background-color: lightskyblue;
         }
-   </style>
+        .purple-text {
+            color: purple;
+        }
+        .important {
+            font-weight: bold;
+        }
+        #lead-paragraph {
+            color:red;
+            font-weight: bold;
+        }
+        .important:hover {
+            color: orange;
+        }  
+        
+        a[href="http://www.dustyscardshop.com"] {
+            background-color: yellow;
+        }
+        a[href="http://www.github.com"] {
+            background-color: red;
+            padding: 1rem;  
+        }
+        h1 {
+            color: red;
+            border-style: solid;
+            border-width: 5px;
+            border-color: black;
+        }
+        p.important {
+            width: 75 %;
+        }
+        img {
+            border-style: dashed;
+            border-width: 10px;
+            border-color: green;
+        }
+    </style>
 </head>
 <body>
     <h1>My First CSS Page</h1>
-    <p>Everything is Awesome!</p>
-    
+    <p class="purple-text">Everything is Awesome!</p>
+    <p class="important purple-text">No really, the world is not filled with hopelessness and despair, I promise.</p>
+    <p id="lead-paragraph">The world is a happy and sensible place.</p>
+    <a href="http://www.dustyscardshop.com">Visit Dusty's Card Shop!</a>
+    <a href="http://www.github.com">Visit GitHub!</a>
+    <img src="/Users/dustinwilliams/Desktop/html100/html-basics/Dusty's. Picture copy.jpg" width="150" height="150" alt="A picture of a SEXY dude!">
 </body>
 </html>

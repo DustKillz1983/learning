@@ -1,0 +1,44 @@
+h1 {
+    color: blue;
+}
+p {
+    color: green;
+}
+body {
+    background-color: lightskyblue;
+}
+.purple-text {
+    color: purple;
+}
+.important {
+    font-weight: bold;
+}
+#lead-paragraph {
+    color:red;
+    font-weight: bold;
+}
+.important:hover {
+    color: orange;
+}  
+
+a[href="http://www.dustyscardshop.com"] {
+    background-color: yellow;
+}
+a[href="http://www.github.com"] {
+    background-color: red;
+    padding: 1rem;  
+}
+h1 {
+    color: red;
+    border-style: solid;
+    border-width: 5px;
+    border-color: black;
+}
+p.important {
+    width: 75%;
+}
+img {
+    border-style: dashed;
+    border-width: 10px;
+    border-color: green;
+}
